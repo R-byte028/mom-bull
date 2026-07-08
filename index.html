@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="MOM BULL is a futuristic memecoin experience built for momentum, community, and moonshot energy." />
+    <meta name="theme-color" content="#050816" />
+    <title>MOM BULL | Future-Ready Memecoin</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <div class="page-loader" id="page-loader" aria-hidden="true">
+      <div class="loader-ring"></div>
+    </div>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+    <div class="custom-cursor" id="custom-cursor" aria-hidden="true"></div>
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+
+    <!-- Header / Navigation -->
+    <header class="site-header">
+      <div class="container nav-shell">
+        <a class="brand" href="#home" aria-label="MOM BULL home">
+          <img src="assets/images/logo.png" alt="MOM BULL logo mark" loading="eager" decoding="async" fetchpriority="high" />
+          <span>MOM BULL</span>
+        </a>
+        <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="#home" class="active">Home</a>
+          <a href="#about">About</a>
+          <a href="#tokenomics">Tokenomics</a>
+          <a href="#contract">Contract</a>
+          <a href="#roadmap">Roadmap</a>
+          <a href="#community">Community</a>
+          <a href="#faq">FAQ</a>
+          <a class="buy-link" href="#buy">Buy</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+      <!-- Hero Section -->
+      <section class="hero-section" id="home">
+        <div class="container hero-grid">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">Space • Moon • Bull Market • Crypto</p>
+            <h1>MOM BULL</h1>
+            <p class="hero-subtitle">The Strongest Bull on the Blockchain.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#buy" data-link="buy">BUY NOW</a>
+              <a class="btn btn-secondary" href="#buy" data-link="dexscreener">VIEW CHART</a>
+              <a class="btn btn-secondary" href="#buy">WHITEPAPER</a>
+              <a class="btn btn-secondary" href="#community">JOIN COMMUNITY</a>
+            </div>
+          </div>
+          <div class="hero-visual reveal">
+            <div class="moon-orbit">
+              <div class="moon"></div>
+              <div class="moon-halo" aria-hidden="true"></div>
+              <div class="moon-dust" aria-hidden="true"></div>
+              <div class="shooting-stars" aria-hidden="true">
+                <span class="shoot" style="--d:0s"></span>
+                <span class="shoot" style="--d:2s"></span>
+                <span class="shoot" style="--d:4s"></span>
+                <span class="shoot" style="--d:6s"></span>
+              </div>
+              <img class="hero-image" src="assets/images/mooncommander.png" alt="MOM BULL standing inside a glowing moon" loading="eager" decoding="async" fetchpriority="high" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section class="section" id="about">
+        <div class="container split-grid about-two">
+          <div class="reveal about-visual">
+            <article class="info-card about-card">
+              <img class="about-image" src="assets/images/meme1.jpg" alt="MOM BULL mission artwork: neon bull crest amid cosmic haze" loading="lazy" decoding="async" />
+              <p class="eyebrow">About</p>
+              <h3>Mission</h3>
+              <p>We make participation feel premium through thoughtful design, community-driven growth, and rewards that keep the herd engaged.</p>
+              <div class="pill-row">
+                <span>AI-Driven Growth</span>
+                <span>Utility Layer</span>
+                <span>Solana Native</span>
+              </div>
+            </article>
+          </div>
+          <div class="reveal about-panel">
+            <p class="eyebrow">About</p>
+            <h2>We turn attention into momentum.</h2>
+            <p>MOM BULL is a premium crypto experience designed for believers, builders, and traders who want a bold narrative backed by a high-energy community.</p>
+            <div class="pill-row">
+              <span>AI-Driven Growth</span>
+              <span>Utility Layer</span>
+              <span>Cross-Chain Ready</span>
+            </div>
+            <p class="text-link">Built for launch velocity, longevity, and a community that moves together.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Core Crew</p>
+            <h2>Small team. Massive energy.</h2>
+          </div>
+          <div class="cards-grid">
+            <article class="info-card reveal">
+              <h3>Nova</h3>
+              <p>Community architect shaping every live event and token drop.</p>
+            </article>
+            <article class="info-card reveal">
+              <h3>Rex</h3>
+              <p>Growth strategist driving viral campaigns and momentum signals.</p>
+            </article>
+            <article class="info-card reveal">
+              <h3>Echo</h3>
+              <p>Product lead building the futuristic launch experience and tooling.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Features Section -->
+      <section class="section" id="features">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Features</p>
+            <h2>Built for the future of internet culture.</h2>
+          </div>
+          <div class="cards-grid">
+            <article class="info-card reveal">
+              <h3>Neon Utility</h3>
+              <p>Smart token mechanics with real engagement loops and premium rewards.</p>
+            </article>
+            <article class="info-card reveal">
+              <h3>Community Engine</h3>
+              <p>Gamified missions, creator drops, and a high-voltage social loop.</p>
+            </article>
+            <article class="info-card reveal">
+              <h3>Moonshot Design</h3>
+              <p>Glassy visuals, fast performance, and a cinematic launch experience.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Tokenomics Section -->
+      <section class="section" id="tokenomics">
+        <div class="container tokenomics-shell">
+          <div class="tokenomics-panel reveal">
+            <p class="eyebrow">Tokenomics</p>
+            <h2>Scarcity meets velocity.</h2>
+            <p>The MOM BULL economy is crafted to reward participation while preserving long-term ecosystem strength.</p>
+            <div class="metric-list">
+              <div><strong>40%</strong><span>Community rewards</span></div>
+              <div><strong>25%</strong><span>Liquidity</span></div>
+              <div><strong>20%</strong><span>Development</span></div>
+              <div><strong>15%</strong><span>Marketing</span></div>
+            </div>
+          </div>
+          <div class="tokenomics-chart reveal">
+            <div class="progress-row"><span>Rewards</span><div class="progress-bar"><i style="width: 40%"></i></div></div>
+            <div class="progress-row"><span>Liquidity</span><div class="progress-bar"><i style="width: 25%"></i></div></div>
+            <div class="progress-row"><span>Growth</span><div class="progress-bar"><i style="width: 20%"></i></div></div>
+            <div class="progress-row"><span>Marketing</span><div class="progress-bar"><i style="width: 15%"></i></div></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contract Section -->
+      <section class="section contract-section" id="contract">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Contract</p>
+            <h2>Verified address with cross-chain reach.</h2>
+          </div>
+          <div class="contract-grid">
+            <article class="contract-card reveal">
+              <h3>Token</h3>
+              <p>MOMBULL</p>
+            </article>
+            <article class="contract-card reveal">
+              <h3>Chain</h3>
+              <p>Solana</p>
+            </article>
+            <article class="contract-card reveal">
+              <h3>Tax</h3>
+              <p>1% burn / 2% liquidity</p>
+            </article>
+            <article class="contract-card reveal">
+              <h3>Audit</h3>
+              <p>Pending verification</p>
+            </article>
+          </div>
+          <div class="contract-actions reveal">
+            <a class="btn btn-secondary" href="#buy" data-link="buy">Buy on DEX</a>
+            <a class="btn btn-secondary" href="#" data-link="explorer">View on Solscan</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Roadmap Section -->
+      <section class="section roadmap-section" id="roadmap">
+        <div class="container roadmap-content">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Roadmap</p>
+            <h2>The ascent begins now.</h2>
+          </div>
+          <div class="timeline">
+            <article class="timeline-item reveal">
+              <h3>Phase I</h3>
+              <p>Launch the brand, social presence, and early community rewards.</p>
+            </article>
+            <article class="timeline-item reveal">
+              <h3>Phase II</h3>
+              <p>Unlock creator partnerships, engagement drops, and premium utility.</p>
+            </article>
+            <article class="timeline-item reveal">
+              <h3>Phase III</h3>
+              <p>Scale staking, liquidity, and community-led campaigns globally.</p>
+            </article>
+            <article class="timeline-item reveal">
+              <h3>Phase IV</h3>
+              <p>Expand into a full ecosystem experience with next-gen rewards.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Community Section -->
+      <section class="section" id="community">
+        <div class="container community-shell">
+          <div class="reveal gallery-visual">
+            <img src="assets/images/roadmap-charge.png" alt="MOM BULL roadmap background layer" class="preview-image meme-gallery-image" loading="lazy" decoding="async" />
+          </div>
+          <div class="reveal community-card">
+            <p class="eyebrow">Community</p>
+            <h2>Join the strongest bull movement.</h2>
+            <p>Connect, create, and trade with a crowd that feels like the future of crypto culture.</p>
+            <div class="community-counters">
+              <article class="community-counter">
+                <strong data-target="120000">0</strong>
+                <span>Active Members</span>
+              </article>
+              <article class="community-counter">
+                <strong data-target="52000">0</strong>
+                <span>Telegram Followers</span>
+              </article>
+              <article class="community-counter">
+                <strong data-target="187000">0</strong>
+                <span>Twitter Reach</span>
+              </article>
+              <article class="community-counter">
+                <strong data-target="42">0</strong>
+                <span>Live Campaigns</span>
+              </article>
+            </div>
+            <div class="social-links">
+              <a href="#" data-link="twitter">X / Social</a>
+              <a href="#" data-link="telegram">Telegram</a>
+              <a href="#" data-link="discord">Discord</a>
+              <a href="#" data-link="explorer">Explorer</a>
+            </div>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#buy" data-link="buy">Join the Herd</a>
+              <a class="btn btn-secondary" href="#faq">Read FAQ</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ Section -->
+      <section class="section cta-section" id="faq">
+        <img class="cta-image" src="assets/images/cta-legendary.png" alt="MOM BULL cinematic poster-style call-to-action artwork" loading="lazy" decoding="async" />
+        <div class="container cta-shell">
+          <div class="section-heading reveal">
+            <p class="eyebrow">FAQ</p>
+            <h2>Questions, answered fast.</h2>
+          </div>
+          <div class="faq-list">
+            <details class="faq-item reveal" open>
+              <summary>What makes MOM BULL different?</summary>
+              <p>It combines cinematic design, strong community mechanics, and a premium launch experience.</p>
+            </details>
+            <details class="faq-item reveal">
+              <summary>How can I get involved?</summary>
+              <p>Join the community channels, follow the roadmap, and participate in reward campaigns.</p>
+            </details>
+            <details class="faq-item reveal">
+              <summary>Is it built for long-term growth?</summary>
+              <p>Yes. The token structure and roadmap support sustained momentum as the ecosystem evolves.</p>
+            </details>
+            <details class="faq-item reveal">
+              <summary>Where can I find the contract?</summary>
+              <p>Contract details are listed in the Contract section, with a direct verification link to the explorer.</p>
+            </details>
+            <details class="faq-item reveal">
+              <summary>What token utility is planned?</summary>
+              <p>Rewards, liquidity support, and campaign activations are designed to keep holders engaged.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="section cta-band" id="buy">
+        <div class="container cta-band-shell reveal">
+          <div>
+            <p class="eyebrow">Final Call</p>
+            <h2>Enter the next legendary bull run.</h2>
+          </div>
+          <a class="btn btn-primary" href="#contract">Buy on DEX</a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-shell">
+        <div class="footer-brand">
+          <div>
+            <p class="eyebrow">MOM BULL</p>
+            <p>Premium meme token built for culture, momentum, and a thriving community.</p>
+          </div>
+          <div class="footer-social">
+            <a href="#" data-link="twitter">X</a>
+            <a href="#" data-link="telegram">Telegram</a>
+            <a href="#" data-link="discord">Discord</a>
+          </div>
+        </div>
+        <div class="footer-journey">
+          <p class="eyebrow">The journey doesn't end here.</p>
+          <h3>The journey doesn't end here.
+            <br />The next bull run starts with you.</h3>
+          <div class="footer-cta">
+            <a class="btn btn-primary" href="#buy" data-link="buy">BUY NOW</a>
+            <a class="btn btn-secondary" href="#" data-link="twitter">JOIN X</a>
+            <a class="btn btn-secondary" href="#" data-link="dexscreener">VIEW CHART</a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <a href="#about">About</a>
+          <a href="#tokenomics">Tokenomics</a>
+          <a href="#contract">Contract</a>
+          <a href="#faq">FAQ</a>
+        </div>
+      </div>
+      <div class="container footer-credit">
+        <p>&copy; <span id="year"></span> MOM BULL. Built for the next moonshot.</p>
+      </div>
+    </footer>
+
+    <button class="back-to-top" type="button" aria-label="Scroll to top">↑</button>
+
+    <script src="js/config.js"></script>
+    <script src="js/particles.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>

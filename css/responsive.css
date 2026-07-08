@@ -1,0 +1,113 @@
+@media (max-width: 900px) {
+  .hero-grid,
+  .split-grid,
+  .stats-grid,
+  .cards-grid,
+  .timeline,
+  .tokenomics-shell,
+  .community-shell,
+  .contract-grid,
+  .community-counters,
+  .hero-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-section {
+    padding-top: 7.5rem;
+  }
+
+  .contract-actions,
+  .footer-shell,
+  .social-links {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .moon-orbit {
+    width: min(480px, 86vw);
+  }
+
+  .hero-image {
+    width: calc(72% * 0.86);
+    max-width: 420px;
+    bottom: 5%;
+  }
+
+  /* About two-column collapses to single column on smaller screens */
+  .split-grid.about-two {
+    grid-template-columns: 1fr;
+  }
+
+  .about-card {
+    width: 100%;
+    max-width: 540px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 760px) {
+  .nav-toggle {
+    display: block;
+  }
+
+  .site-nav {
+    position: absolute;
+    top: calc(100% + 0.6rem);
+    right: 0;
+    left: 0;
+    flex-direction: column;
+    align-items: flex-start;
+    background: rgba(5, 8, 22, 0.96);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 1rem;
+    display: none;
+  }
+
+  .site-nav.open {
+    display: flex;
+  }
+
+  .footer-shell,
+  .cta-band-shell {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .custom-cursor {
+    display: none;
+  }
+
+  body {
+    cursor: auto;
+  }
+
+  .hero-actions,
+  .pill-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .btn,
+  .buy-btn {
+    width: 100%;
+  }
+
+  .hero-section {
+    text-align: center;
+  }
+
+  .hero-badges {
+    justify-content: center;
+  }
+
+  .moon-orbit {
+    width: min(420px, 84vw);
+  }
+
+  .hero-image {
+    width: calc(72% * 0.82);
+    max-width: 320px;
+    bottom: 2%;
+  }
+}
